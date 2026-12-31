@@ -1,5 +1,25 @@
+# Dependencies
 node_modules/
+
+# Playwright
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+/playwright/.auth/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Authentication data
+storageState.json
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
